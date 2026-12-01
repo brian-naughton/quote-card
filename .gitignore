@@ -1,0 +1,7 @@
+# Only the app, the README and the licence are published.
+video/
+*.wav
+*.m4a
+quote-card.html
+quote-card.v1.html
+.DS_Store
